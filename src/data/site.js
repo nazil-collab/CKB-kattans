@@ -41,6 +41,18 @@ export const about = {
   button: { label: 'Read our story', to: 'about' },
 }
 
+// "Why choose us" on the home page. Edit freely.
+export const why = {
+  label: 'Why us',
+  title: 'Why choose us',
+  items: [
+    { title: 'Menu variety', text: 'From slow-cooked biryani at Kattans to espresso, burgers, pasta and steaks at C&K Cafe.' },
+    { title: 'Ambience', text: 'Warm, relaxed rooms in Kondotty and Feroke, made for families, friends and long conversations.' },
+    { title: 'Cooked the slow way', text: 'Our biryani is layered and cooked in big pots over the fire, the way it should be.' },
+    { title: 'Close to you', text: 'Two restaurants and a café across Malappuram and Kozhikode, from the Ceekeybee Group.' },
+  ],
+}
+
 export const outlets = {
   label: 'Find us',
   title: 'Our outlets',

@@ -1,5 +1,5 @@
 import Landing from '../components/Landing'
-import { AboutBlock, CafeBlock, OutletsBlock } from '../components/Sections'
+import { AboutBlock, WhyBlock, CafeBlock, OutletsBlock } from '../components/Sections'
 
 export default function Home({ landingGo }) {
   return (
@@ -7,6 +7,9 @@ export default function Home({ landingGo }) {
       <Landing go={landingGo} />
       <section className="sec">
         <div className="wrap"><AboutBlock /></div>
+      </section>
+      <section className="sec sec-line">
+        <div className="wrap"><WhyBlock /></div>
       </section>
       <section className="sec sec-line">
         <div className="wrap"><CafeBlock /></div>
