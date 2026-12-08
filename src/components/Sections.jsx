@@ -1,6 +1,7 @@
 // Sections shared by Home and their own pages.
 import { about, outlets, cafe, why } from '../data/site'
 import { Photo, Fade, Rise, SectionTitle, Button, VideoReveal } from './Reveal'
+import Icon from './Icons'
 
 export const mapUrl = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`
 
@@ -63,9 +64,9 @@ export function WhyBlock() {
     <>
       <SectionTitle label={why.label} title={why.title} />
       <div className="why">
-        {why.items.map((it, i) => (
+        {why.items.map((it) => (
           <div className="why-item" key={it.title}>
-            <Fade className="why-num">{String(i + 1).padStart(2, '0')}</Fade>
+            <Fade as="div" className="why-icon"><Icon name={it.icon} /></Fade>
             <Rise as="h3" text={it.title} />
             <Fade className="why-text">{it.text}</Fade>
           </div>

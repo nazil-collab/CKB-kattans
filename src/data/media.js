@@ -19,6 +19,7 @@ export const video = {
 }
 
 export const photos = {
+  front:   { src: m('restaurant-front.jpg'), width: 1000, height: 1255, alt: 'CKB Kattans restaurant at night, the sign lit up' },
   fire:    { src: m('still-0.jpg'),  width: 720, height: 1080, alt: 'Wood fire under the biryani pot' },
   pot:     { src: m('still-11.jpg'), width: 720, height: 1080, alt: 'A big pot of biryani, layered and ready for dum' },
   rice:    { src: m('still-13.jpg'), width: 720, height: 1080, alt: 'Biryani rice lifted from the pot, steam rising' },

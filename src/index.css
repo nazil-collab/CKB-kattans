@@ -308,7 +308,9 @@ p { margin: 0 0 1em; }
 .why { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
 .why-item { text-align: center; padding: 44px clamp(16px, 2vw, 28px) 8px; }
 .why-item + .why-item { border-left: 1px solid var(--line); }
-.why-num { font: 500 16px/1 var(--f-head); letter-spacing: .12em; color: var(--accent); margin-bottom: 14px; }
+.why-icon { color: var(--accent); display: flex; justify-content: center; margin-bottom: 18px; }
+.why-icon svg { display: block; transition: transform .6s var(--ease-soft); }
+.why-item:hover .why-icon svg { transform: translateY(-3px); }
 .why-item h3 { margin-bottom: 14px; }
 .why-text { color: var(--muted); max-width: 300px; margin-inline: auto; }
 .outlets.n4 { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1200px; }

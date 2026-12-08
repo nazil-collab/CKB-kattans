@@ -27,7 +27,7 @@ export const home = {
 export const about = {
   label: 'About us',
   title: 'Our story',
-  photo: photos.fire,
+  photo: photos.front,
   pagePhoto: photos.rice,
   paragraphs: [
     'CKB Kattans is a restaurant under the Ceekeybee Group of Companies, a regional transportation and hospitality group working across Malappuram, Kozhikode and Palakkad.',
@@ -46,10 +46,10 @@ export const why = {
   label: 'Why us',
   title: 'Why choose us',
   items: [
-    { title: 'Menu variety', text: 'From slow-cooked biryani at Kattans to espresso, burgers, pasta and steaks at C&K Cafe.' },
-    { title: 'Ambience', text: 'Warm, relaxed rooms in Kondotty and Feroke, made for families, friends and long conversations.' },
-    { title: 'Cooked the slow way', text: 'Our biryani is layered and cooked in big pots over the fire, the way it should be.' },
-    { title: 'Close to you', text: 'Two restaurants and a café across Malappuram and Kozhikode, from the Ceekeybee Group.' },
+    { icon: 'menu', title: 'Menu variety', text: 'From slow-cooked biryani at Kattans to espresso, burgers, pasta and steaks at C&K Cafe.' },
+    { icon: 'ambience', title: 'Ambience', text: 'Warm, relaxed rooms in Kondotty and Feroke, made for families, friends and long conversations.' },
+    { icon: 'slow', title: 'Cooked the slow way', text: 'Our biryani is layered and cooked in big pots over the fire, the way it should be.' },
+    { icon: 'pin', title: 'Close to you', text: 'Two restaurants and a café across Malappuram and Kozhikode, from the Ceekeybee Group.' },
   ],
 }
 
